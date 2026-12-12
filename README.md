@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="./assets/banner.svg" alt="Awesome Cloud Manufacturing Execution (MES) Banner" width="100%" />
+</p>
+
 # Awesome-Cloud-Manufacturing-Execution
 
 ## Top Cloud Manufacturing Execution (MES) Tools Ecosystem
@@ -147,3 +151,52 @@ Below is a detailed comparison of commercial Cloud Manufacturing Execution Syste
 | **[Tulip Interfaces](https://tulip.co)** | **$500M+ Est. Valuation** ($150M+ raised, Series C; NEA & Insight) | 📱 No-code Frontline Operations & Composable Cloud MES platform empowering engineers to build operator apps, vision QC, and eDHRs. | Pharma/life sciences (GxP), medical devices, aerospace, electronics; Digital work instructions, IoT/vision | **Quote-based** (Starts around **~$100–$150+/station/month** billed annually across Essentials & Enterprise) | **No permanent free tier**; **30-day free trial** with Tulip App Library & sandbox environment |
 
 | **[Fulcrum](https://fulcrumpro.com)** | **~$100M+ Est. Valuation** ($30M+ raised, Series A/B; Bessemer) | ⚡ Modern, cloud-native ERP & MES built from the ground up for small-to-midsize custom and discrete manufacturers with live scheduling. | Job shops, metal fabrication, machinery, electronics; Live AI scheduling, shop-floor tablets, BOM/MRP | **Quote-based** (Starts around **~$1,500–$2,500+/month** all-inclusive by company size & users) | **No permanent free tier**; interactive live walkthrough and custom shop-floor assessment |
+
+---
+
+## 🛠️ Open-Source GitHub Projects
+
+### ⭐ Top Open-Source Repositories (Ranked by Stars)
+
+Below is a curated list of the top open-source **Cloud MES**, **ERP/MRP**, **Industrial IoT / Unified Namespace (UNS)**, **SCADA/HMI**, and **BOM/Inventory** repositories on GitHub, **sorted by GitHub star count (descending)**. Click any star badge to view its stargazers.
+
+| Repository | Stars | Category | Core Capabilities & Stack |
+|:---|:---|:---|:---|
+| **[odoo/odoo](https://github.com/odoo/odoo)** | [![GitHub stars](https://img.shields.io/github/stars/odoo/odoo?style=social&color=white)](https://github.com/odoo/odoo/stargazers) | 🏭 **Open-Source ERP / MRP / MES** | Full-suite modular ERP with Manufacturing (MRP), Work Centers, Shop Floor tablet UI, Quality, Maintenance, and PLM (`Python`, `PostgreSQL`). |
+| **[frappe/erpnext](https://github.com/frappe/erpnext)** | [![GitHub stars](https://img.shields.io/github/stars/frappe/erpnext?style=social&color=white)](https://github.com/frappe/erpnext/stargazers) | 🏭 **Open-Source ERP / MRP / MES** | 100% open-source ERPNext with multi-level BOMs, Work Orders, Job Cards, Shop-Floor Operations, Quality Inspection, and Subcontracting (`Python`, `MariaDB`). |
+| **[node-red/node-red](https://github.com/node-red/node-red)** | [![GitHub stars](https://img.shields.io/github/stars/node-red/node-red?style=social&color=white)](https://github.com/node-red/node-red/stargazers) | 🔌 **IIoT & Edge Flow Automation** | Low-code visual programming for wiring shop-floor PLCs, OPC-UA, Modbus, and MQTT Unified Namespace (UNS) pipelines to cloud MES (`Node.js`). |
+| **[thingsboard/thingsboard](https://github.com/thingsboard/thingsboard)** | [![GitHub stars](https://img.shields.io/github/stars/thingsboard/thingsboard?style=social&color=white)](https://github.com/thingsboard/thingsboard/stargazers) | 📡 **Industrial IoT Platform** | Open-source IoT platform for device management, real-time OEE telemetry, rule-engine alerts, and factory dashboards (`Java`, `PostgreSQL`/`Cassandra`). |
+| **[emqx/emqx](https://github.com/emqx/emqx)** | [![GitHub stars](https://img.shields.io/github/stars/emqx/emqx?style=social&color=white)](https://github.com/emqx/emqx/stargazers) | 🌐 **MQTT / UNS Broker** | Cloud-native distributed MQTT 5.0 broker powering high-throughput Unified Namespace (UNS) factory telemetry and Sparkplug B (`Erlang`). |
+| **[eclipse-mosquitto/mosquitto](https://github.com/eclipse-mosquitto/mosquitto)** | [![GitHub stars](https://img.shields.io/github/stars/eclipse-mosquitto/mosquitto?style=social&color=white)](https://github.com/eclipse-mosquitto/mosquitto/stargazers) | 🌐 **Lightweight MQTT Broker** | Lightweight Eclipse Foundation MQTT broker widely used at the factory edge for machine-to-cloud messaging (`C`). |
+| **[inventree/InvenTree](https://github.com/inventree/InvenTree)** | [![GitHub stars](https://img.shields.io/github/stars/inventree/InvenTree?style=social&color=white)](https://github.com/inventree/InvenTree/stargazers) | 📦 **BOM & Inventory Control** | Open-source inventory management, multi-level BOMs, build orders, supplier parts, and barcode/label workflows (`Python`, `Django`). |
+| **[frangoteam/FUXA](https://github.com/frangoteam/FUXA)** | [![GitHub stars](https://img.shields.io/github/stars/frangoteam/FUXA?style=social&color=white)](https://github.com/frangoteam/FUXA/stargazers) | 🖥️ **Web-Based SCADA / HMI** | Modern web-based SCADA/HMI and process visualization supporting OPC-UA, Modbus, Siemens S7, and MQTT (`Node.js`, `Angular`). |
+| **[open62541/open62541](https://github.com/open62541/open62541)** | [![GitHub stars](https://img.shields.io/github/stars/open62541/open62541?style=social&color=white)](https://github.com/open62541/open62541/stargazers) | 🔗 **OPC-UA SDK & Stack** | Open-source C implementation of OPC-UA (IEC 62541) for industrial machine connectivity and PLC/MES integration (`C`). |
+| **[metasfresh/metasfresh](https://github.com/metasfresh/metasfresh)** | [![GitHub stars](https://img.shields.io/github/stars/metasfresh/metasfresh?style=social&color=white)](https://github.com/metasfresh/metasfresh/stargazers) | 🏭 **Open-Source ERP / Manufacturing** | Responsive open-source ERP with production planning, handling units, warehouse management, and batch traceability (`Java`, `React`). |
+| **[thiagoralves/OpenPLC_v3](https://github.com/thiagoralves/OpenPLC_v3)** | [![GitHub stars](https://img.shields.io/github/stars/thiagoralves/OpenPLC_v3?style=social&color=white)](https://github.com/thiagoralves/OpenPLC_v3/stargazers) | ⚙️ **Open-Source PLC Runtime** | IEC 61131-3 compliant open-source Programmable Logic Controller runtime for industrial automation and shop-floor prototyping (`C++`, `Python`). |
+| **[partkeepr/PartKeepr](https://github.com/partkeepr/PartKeepr)** | [![GitHub stars](https://img.shields.io/github/stars/partkeepr/PartKeepr?style=social&color=white)](https://github.com/partkeepr/PartKeepr/stargazers) | 🧩 **Electronic Parts & BOM Inventory** | Open-source electronic component inventory management with storage locations, datasheets, and project BOM tracking (`PHP`, `ExtJS`). |
+
+---
+
+## 📈 Star History
+
+[![Star History Chart](https://api.star-history.com/svg?repos=ishandutta2007/Awesome-Cloud-Manufacturing-Execution&type=Date)](https://star-history.com/#ishandutta2007/Awesome-Cloud-Manufacturing-Execution&Date)
+
+---
+
+## 💖 Support
+
+If you find this **Awesome Cloud Manufacturing Execution (MES)** directory helpful, please consider:
+- ⭐ **Starring** this repository to help others discover it
+- 🔀 **Sharing** it with manufacturing engineers, IIoT architects, and smart-factory teams
+
+---
+
+## 🤝 How to Contribute
+
+Contributions are welcome! Please feel free to submit a Pull Request to add new Cloud MES platforms, open-source IIoT/SCADA/ERP projects, or update pricing and star counts.
+
+---
+
+## ⚖️ Disclaimer
+
+All product names, logos, and brands are property of their respective owners. Pricing, valuations, and star counts are provided for informational purposes and may change over time.
