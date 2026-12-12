@@ -114,7 +114,7 @@ This repository tracks the modern Cloud MES and Smart Manufacturing stack across
 
 
 
-> The global Cloud Manufacturing Execution System (MES) and Smart Factory software market exceeds **$18 billion+** in 2026 and is projected to surpass **$42 billion by 2033** (**12.8%+ CAGR**), driven by composable cloud MES platforms, no-code frontline operator apps, and AI-driven predictive quality/OEE analytics. Industrial automation and enterprise leaders (**Siemens Opcenter**, **Oracle Manufacturing Cloud**, **Dassault DELMIAworks**, **Rockwell FactoryTalk & Plex**, **Epicor MES**) alongside modern cloud-native innovators (**Tulip**, **Fulcrum**, **Katana**, **MRPeasy**) anchor commercial adoption, while open-source platforms (**Odoo**, **ERPNext**, **Metasfresh**, **InvenTree**, **ThingsBoard**, **FUXA**, **Node-RED**) empower manufacturers to build vendor-neutral smart factories.
+> The global Cloud Manufacturing Execution System (MES) and Smart Factory software market exceeds **$18 billion+** in 2026 and is projected to surpass **$42 billion by 2033** (**12.8%+ CAGR**), driven by composable cloud MES platforms, no-code frontline operator apps, and AI-driven predictive quality/OEE analytics. The sector is **moderately fragmented** rather than winner-take-all: industrial automation and enterprise leaders (**Siemens Opcenter**, **Oracle Manufacturing Cloud**, **Dassault DELMIAworks**, **Rockwell FactoryTalk & Plex**, **Epicor MES**) anchor large multi-plant deployments, while modern cloud-native innovators (**Tulip**, **Fulcrum**, **Katana**, **MRPeasy**) and open-source platforms (**Odoo**, **ERPNext**, **Metasfresh**, **InvenTree**, **ThingsBoard**, **FUXA**, **Node-RED**) capture mid-market, job-shop, and vendor-neutral smart factory adoption.
 
 
 
